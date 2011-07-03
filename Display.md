@@ -6,9 +6,9 @@ Usage:
 
 eg.
 
-   display.print("Hello");
+    display.print("Hello");
 
-will prinf "Hello" to display.
+will print "Hello" to display.
 
 ##Functions you are interested in:
 
