@@ -4,4 +4,4 @@ You can use these 3 functions to set motors power:
     setRightMotor(int16_t speed);
     setMotorPower(int16_t left, int16_t right);
 
-These are pretty much self-explanatory. speed must be between -255 and 255.
+These are pretty much self-explanatory. Speed must be between -255 and 255.
