@@ -43,7 +43,7 @@ Moves the cursor in given direction (LCD_LEFT or LCD_RIGHT) by num positions.
 
     void scroll(uint8_t direction, uint8_t num, uint16_t delay_time);
 
-Scrolls displays content in direction (LCD_LEFT or LCD_RIGHT) by num positions. After each position shift, there will be delay of delay_time ms. WARNING: this is blocking call.
+Scrolls displays content in direction (LCD_LEFT or LCD_RIGHT) by num positions. After each position shift, there will be delay of delay_time ms. This should be used to text scrolling. WARNING: this is blocking call. 
 
     void gotoXY(uint8_t x, uint8_t y)
 
