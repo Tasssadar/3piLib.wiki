@@ -1,5 +1,15 @@
 Display library is mostly ported from official Pololu 3pi library.
 
+Usage:
+
+    display.function();
+
+eg.
+
+   display.print("Hello");
+
+will prinf "Hello" to display.
+
 ##Functions you are interested in:
 
     inline void print(const char *str);
