@@ -1,3 +1,4 @@
+### Delays
 You can use these funtions to make delay:
 
     inline void delayMicroseconds(uint16_t microseconds);
