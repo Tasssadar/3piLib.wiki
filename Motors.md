@@ -12,4 +12,4 @@ These are pretty much self-explanatory. Speed must be between -255 and 255.
 
     void setMotorPowerID(uint8_t motor, int16_t speed);
 
-Helper - motor is motor id, 0 for left and 1 for right.
+Helper - motor is motor id, 0 for left and 1 for right. It sets speed directly (as if setSoftAccel(false)).
