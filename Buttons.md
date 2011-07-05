@@ -1,6 +1,6 @@
 You can use input from 3 buttons(A, B and C) in your program. Their masks on PORTB are defined as BUTTON_A, BUTTON_B and BUTTON_C.
 
-You can use these functions:
+These mask are also to be used in these functions:
 
     inline bool isPressed(uint8_t buttons);
 
