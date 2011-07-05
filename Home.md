@@ -3,4 +3,5 @@ Welcome to the 3piLib wiki!
 [[Motors]] - description of motors api  
 [[Display]] - description of display api  
 [[RS232]] - description of rs232 api  
-[[Timer]] - what time related functions can you use.
+[[Timer]] - what time related functions can you use  
+[[Surface and battery sensors]] - you can use there to make line-following robot
