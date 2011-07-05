@@ -4,7 +4,7 @@ You can use these functions:
 
     inline int16_t getSensorValue(uint8_t index);
 
-Returns sensor value in range from -512 to 511, where 511 material with best absorption ability. Index is sensor id from 0 to 4.
+Returns sensor value in range from -512 to 511, where 511 material with best absorption ability. Index is sensor id from 0 to 4. [Sensors ID map](http://valhalla-team.com/sensors_id.jpg)
 
     inline void calibrate_sensors();
 
