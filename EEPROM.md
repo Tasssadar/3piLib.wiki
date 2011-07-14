@@ -12,7 +12,8 @@ It will load two bytes from eeprom and store them as uint16, if they are saved a
 ###Saving data
     template <typename T> void store_eeprom(uint16_t address, T value);
 
-Store value to address. Address must be within 0 to 1024 range. If value is more then 1 byte wide, this fuction will save them all as big endian.
+Store value to address. Address must be within 0 to 1024 range. If value is more then 1 byte wide, this fuction will save them all as big endian.  
+Warning: This is a blocking call, EEPROM write of 1 byte takes around 4 ms!
 
 
 
