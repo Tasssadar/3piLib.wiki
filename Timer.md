@@ -7,9 +7,9 @@ Makes delay of microseconds.
 
     inline void delay(uint16_t ms);
 
-### Ticks counter
 Makes delay of ms milliseconds.
 
+### Ticks counter
     uint32_t getTicksCount()
 
 Gets ms from start of the program or last resetTicks() call.
