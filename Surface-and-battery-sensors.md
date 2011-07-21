@@ -14,3 +14,5 @@ Call this function when all sensors are on same material to calibrate their valu
 
 Returns battery voltage in millivolts.
 
+###Low battery warning
+When battery is under 4800 mV, the buzzer will start beeping.
