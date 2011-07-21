@@ -7,3 +7,4 @@ Welcome to the 3piLib wiki!
 [[Surface and battery sensors]] - you can use there to make line-following robot  
 [[Buttons]] - Some button things  
 [[EEPROM]] - Functions to save and load your data from/to eeprom
+[[Buzzer]] - Beep!
