@@ -17,7 +17,7 @@ Vypíše text na současnou pozici kurzoru.
     template <typename T>
     void printNumber(T n, uint8_t width = 0);
 
-Vypíše číslo na současnou pozici kurzoru. Pokud změní te _width_ na jiné číslo než 0, výsledek bude alespoň _width_ pozic široký - pokud číslo samotné má méně pozic, bude před něj umístěno odpovídající množství mezer.
+Vypíše číslo na současnou pozici kurzoru. Pokud změníte _width_ na jiné číslo než 0, výsledek bude alespoň _width_ pozic široký - pokud číslo samotné má méně pozic, bude před něj umístěno odpovídající množství mezer.
 
     inline void send_data(uint8_t data);
 
