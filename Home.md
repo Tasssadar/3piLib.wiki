@@ -16,3 +16,4 @@ Welcome to the 3piLib wiki!
 [[RS-232]] - posílání informací po RS232 lince  
 [[Čas]] - vytváření prodlev, počítadlo ticků  
 [[Senzory odrazivosti a baterie]]  
+[[Tlačítka] - Pár pomocníků pro práci s tlačítky
