@@ -17,4 +17,4 @@ Welcome to the 3piLib wiki!
 [[Čas]] - vytváření prodlev, počítadlo ticků  
 [[Senzory odrazivosti a baterie]]  
 [[Tlačítka]] - Pár pomocníků pro práci s tlačítky  
-[[EEPROM-paměť]] - Ukládání a čtení dat z EEPROM paměti  
+[[EEPROM paměť]] - Ukládání a čtení dat z EEPROM paměti  
