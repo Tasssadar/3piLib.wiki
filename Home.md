@@ -1,5 +1,6 @@
 Welcome to the 3piLib wiki!
 
+## English
 [[Motors]] - description of motors api  
 [[Display]] - description of display api  
 [[RS232]] - description of rs232 api  
@@ -8,3 +9,6 @@ Welcome to the 3piLib wiki!
 [[Buttons]] - Some button things  
 [[EEPROM]] - Functions to save and load your data from/to eeprom  
 [[Buzzer]] - Beep!
+
+## Česky
+WIP...
