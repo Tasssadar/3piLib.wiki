@@ -37,11 +37,11 @@ Schová kurzor.
 
     void moveCursor(uint8_t direction, uint8_t num);
 
-Přesune kurzor ve směru _direction_ (musí být LCD_LEFT nebo LCD_RIGHT) o _num_ pozic.
+Přesune kurzor ve směru _direction_ (musí být `LCD_LEFT` nebo `LCD_RIGHT`) o _num_ pozic.
 
     void scroll(uint8_t direction, uint8_t num, uint16_t delay_time);
 
-Odroluje obsah displeje ve směru _direction_ (musí být LCD_LEFT nebo LCD_RIGHT) o _num_ pozic. Posunuje se poistupně po jednotlivých znacích, mezi každým posunem bude prodleva _delay_time_ ms. VAROVÁNÍ: pokud nastavíte delay_time a posunuje te o více než jednu pozici, je toto blokující funkce.
+Odroluje obsah displeje ve směru _direction_ (musí být `LCD_LEFT` nebo `LCD_RIGHT`) o _num_ pozic. Posunuje se poistupně po jednotlivých znacích, mezi každým posunem bude prodleva _delay_time_ ms. VAROVÁNÍ: pokud nastavíte delay_time a posunuje te o více než jednu pozici, je toto blokující funkce.
 
     void gotoXY(uint8_t x, uint8_t y)
 
