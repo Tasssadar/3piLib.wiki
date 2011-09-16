@@ -14,5 +14,5 @@ Welcome to the 3piLib wiki!
 [[Motory]] - jak řídit motory  
 [[Displej]] - jak se píše na displej  
 [[RS-232]] - posílání informací po RS232 lince  
-[[Čas]] - vytváření prodlev, počítadlo ticků
-[[Senzory odrazivosti a baterie]]
+[[Čas]] - vytváření prodlev, počítadlo ticků  
+[[Senzory odrazivosti a baterie]]  
