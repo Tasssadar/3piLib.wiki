@@ -18,3 +18,4 @@ Welcome to the 3piLib wiki!
 [[Senzory odrazivosti a baterie]]  
 [[Tlačítka]] - Pár pomocníků pro práci s tlačítky  
 [[EEPROM paměť]] - Ukládání a čtení dat z EEPROM paměti  
+[[Bzučák]] - Pískaní bzučákem
