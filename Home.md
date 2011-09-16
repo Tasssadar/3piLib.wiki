@@ -11,4 +11,4 @@ Welcome to the 3piLib wiki!
 [[Buzzer]] - Beep!
 
 ## Česky
-WIP...
+[[Motory]] - jak řídit motory  
