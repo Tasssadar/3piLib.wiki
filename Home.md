@@ -12,3 +12,4 @@ Welcome to the 3piLib wiki!
 
 ## Česky
 [[Motory]] - jak řídit motory  
+[[Displej]] - jak se píše na displej  
