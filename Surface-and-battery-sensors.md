@@ -9,6 +9,11 @@ Returns sensor value in range from -512 to 511, where 511 material with best abs
     inline void calibrate_sensors();
 
 Call this function when all sensors are on same material to calibrate their values.
+
+    void cal_round();
+
+This will periodically call calibrate_sensors() (every 20ms) while turning left, right and then into original position. It is to be used for calibration while folowing line. **Will block program execution for 1600ms!**
+
 ###Battery Voltage
     inline uint16_t getBatteryVoltage();
 
