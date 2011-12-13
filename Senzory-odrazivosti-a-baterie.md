@@ -7,7 +7,11 @@ Vrátí hodnotu na senzoru v rozmezí -512 až 511, kde 511 je materiál nejvíc
 
     inline void calibrate_sensors();
 
-Kalibrace hodnot senzorů, zatím moc nefunguje.
+Kalibrace hodnot senzorů - použít pokud jsou všechny senzory na stejném povrchu.
+
+    void cal_round();
+
+Každých 20ms volá calibrate_sensors() a otočí se doleva, doprava a skončí ve výchozí poloze. Určeno ke kalibraci na čáru. **Zastaví program na 1600ms!**
 
 ###Napětí baterie
     inline uint16_t getBatteryVoltage();
