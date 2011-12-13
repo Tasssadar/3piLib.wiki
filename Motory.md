@@ -1,4 +1,4 @@
-Ve výchozím stavu je rychlost motoru nastavována s určitou prodlevou, aby nebyly převodovky tolik zatěžovány. Znamená to, že když stojíte na místě a nastavíte rychlost na 255, 3pi na tuto rychlost postupně zrychlí, nyní je nastaveno 1ms/1 bod rychlosti, to znamená že to 3pi bude trvat 255 ms. Tento mód můžete vypnout pomocí volání této funkce s argumentem "false", ale není to doporučováno:
+Ve výchozím stavu je rychlost motoru nastavována s určitou prodlevou, aby nebyly převodovky tolik zatěžovány. Znamená to, že když stojíte na místě a nastavíte rychlost na 255, 3pi na tuto rychlost postupně zrychlí, nyní je nastaveno 1ms/1 bod rychlosti, to znamená že to 3pi bude trvat 255 ms. Tento mód můžete vypnout pomocí volání této funkce s argumentem "false", ale není to doporučeno:
 
     inline void setSoftAccel(bool enabled);
 
