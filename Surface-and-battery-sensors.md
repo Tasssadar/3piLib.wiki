@@ -16,7 +16,7 @@ This will periodically call calibrate_sensors() (every 20ms) while turning left,
 
     void store_sensor_cal(uint16_t address);
 
-This function stores calibration values to EEPROM at given address. Calibration data are 10 bytes long. **Blocking call. Saving data can take up to 50ms**.
+This function stores calibration values to EEPROM at given address. Calibration data are 14 bytes long. **Blocking call. Saving data can take up to 50ms**.
 
     void load_sensor_cal(uint16_t address);
 
