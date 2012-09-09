@@ -15,7 +15,7 @@ Každých 20ms volá calibrate_sensors() a otočí se doleva, doprava a skončí
 
     void store_sensor_cal(uint16_t address);
 
-Tahle funkce uloží kalibrační data senzorů do EEPROM na zadanou adresu. Tyto data jsou 14 bytů dlouhá. **Zastaví program až na 60ms!**.
+Tahle funkce uloží kalibrační data senzorů do EEPROM na zadanou adresu. Tato data jsou 14 bytů dlouhá. **Zastaví program až na 60ms!**.
 
     void load_sensor_cal(uint16_t address);
 
