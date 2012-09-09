@@ -13,6 +13,14 @@ Kalibrace hodnot senzorů - použít pokud jsou všechny senzory na stejném pov
 
 Každých 20ms volá calibrate_sensors() a otočí se doleva, doprava a skončí ve výchozí poloze. Určeno ke kalibraci na čáru. **Zastaví program na 1600ms!**
 
+    void store_sensor_cal(uint16_t address);
+
+Tahle funkce uloží kalibrační data senzorů do EEPROM na zadanou adresu. **Zastaví program až na 50ms!**.
+
+    void load_sensor_cal(uint16_t address);
+
+Načta kalibrační data ze zadané adresy z EEPROM. Kalibrační data ukládejte pomocí `store_sensor_cal()`.
+
 ###Napětí baterie
     inline uint16_t getBatteryVoltage();
 
