@@ -14,6 +14,14 @@ Call this function when all sensors are on same material to calibrate their valu
 
 This will periodically call calibrate_sensors() (every 20ms) while turning left, right and then into original position. It is to be used for calibration while folowing line. **Will block program execution for 1600ms!**
 
+    void store_sensor_cal(uint16_t address);
+
+This function stores calibration values to EEPROM at given address. Calibration data are 10 bytes long. **Blocking call. Saving data can take up to 50ms**.
+
+    void load_sensor_cal(uint16_t address);
+
+This function loads calibration values from EEPROM at given address. Data can be saved to EEPROM with `store_sensor_cal()`.
+
 ###Battery Voltage
     inline uint16_t getBatteryVoltage();
 
