@@ -10,7 +10,7 @@ eg.
 
 will print "Hello" to display.
 
-##Functions you are interested in:
+## Functions you are interested in:
 
     inline void print(const char *str);
 
@@ -57,7 +57,7 @@ Moves cursor to x y position. X must be in range from 0 to 7, Y in range from 0 
 Helpers. Prints str/num to x and y position. Shifts the cursor.
 
 
-##Command functions:
+## Command functions:
 
     inline void send_cmd(uint8_t cmd);
     inline void send_4bit_cmd(uint8_t cmd);
