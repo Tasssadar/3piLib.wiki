@@ -45,7 +45,7 @@ Odroluje obsah displeje ve směru _direction_ (musí být `LCD_LEFT` nebo `LCD_R
 
     void gotoXY(uint8_t x, uint8_t y)
 
-Přesune kurzor na pozici _x_ _y_. X je sloupec a musí být v rozsahu 0 až 7, Y je sloupec a musí být 0 nebo 1.
+Přesune kurzor na pozici _x_ _y_. X je sloupec a musí být v rozsahu 0 až 7, Y je řádek a musí být 0 nebo 1.
     inline void printToXY(const char *str, uint8_t x, uint8_t y);
 
     template <typename T>
