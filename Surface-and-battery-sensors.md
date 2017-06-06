@@ -22,10 +22,10 @@ This function stores calibration values to EEPROM at given address. Calibration 
 
 This function loads calibration values from EEPROM at given address. Data can be saved to EEPROM with `store_sensor_cal()`.
 
-###Battery Voltage
+### Battery Voltage
     inline uint16_t getBatteryVoltage();
 
 Returns battery voltage in millivolts.
 
-###Low battery warning
+### Low battery warning
 When battery is under 4800 mV, the buzzer will start beeping.
