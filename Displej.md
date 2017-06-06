@@ -8,7 +8,7 @@ to znamená že pokud chci vypsat ahoj, napíšu
 
     display.print("ahoj");
 
-##Funkce, které vás pravděpodobně budou zajímat
+## Funkce, které vás pravděpodobně budou zajímat
 
     inline void print(const char *str);
 
@@ -54,7 +54,7 @@ Přesune kurzor na pozici _x_ _y_. X je sloupec a musí být v rozsahu 0 až 7, 
 Vypíše text/číslo na pozici _x_ _y_ a přesune kurzor.
 
 
-##Příkazové funkce:
+## Příkazové funkce:
 
     inline void send_cmd(uint8_t cmd);
     inline void send_4bit_cmd(uint8_t cmd);
