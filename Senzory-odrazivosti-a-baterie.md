@@ -2,6 +2,8 @@ Tato část knihovny je povětšinou naportovaná z Yunimin knihovny.
 
 ### Senzory odrazivosti povrchu
 
+#### getSensorValue()
+
     inline int16_t getSensorValue(uint8_t index);
 
 Vrátí hodnotu na senzoru v rozmezí 0 až 1023, kde 1023 je materiál nejvíce pohlcující světlo (černá barva/páska). Parametr _index_ je označení senzoru (id) od 0 do 4. Nejlevější senzor ma id 0 a postupně se přičítá až k nejpravějšímu senzoru s id 4. Prostřední senzor - id 2.
